@@ -1,13 +1,10 @@
 {
   "name": "bolly-landing-page",
   "version": "1.0.0",
-  "description": "Bolly - Knock Out Flakes 3D Landing Page",
-  "main": "index.html",
+  "private": true,
   "scripts": {
+    "build": "echo 'Static deployment ready'",
     "start": "node server.js",
     "dev": "node server.js"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC"
+  }
 }
